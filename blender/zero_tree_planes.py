@@ -1,7 +1,7 @@
 """
 Zero Tree — Space B: Consecutive Euclidean Planes
 Paper: "How an Addition EQUALS a Subtraction"
-Engine: ValaQuenta/zero_lattice.py v0.100
+Engine: ValaQuenta/working/engines_pending/zero_lattice.py v0.100
 
 Run inside Blender: Scripting editor → Run Script.
 
