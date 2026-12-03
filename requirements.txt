@@ -1,0 +1,5 @@
+# AbrikosovTree: what this repository's own code imports (tools/repo_venv.py, root environment versions)
+matplotlib>=3.11  # tested 3.11.2
+mpmath>=1.3  # tested 1.3.0
+numpy>=2.5  # tested 2.5.5
+scipy>=1.18  # tested 1.18.1
