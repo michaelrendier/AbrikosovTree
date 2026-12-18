@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "AbrikosovTree"
+license: GPL-3.0-only
+repository-code: "https://github.com/michaelrendier/AbrikosovTree"
+authors:
+  - family-names: Allison
+    given-names: Cody Michael
+    alias: Michael Rendier
+    email: the.wandering.god@gmail.com
+    orcid: "https://orcid.org/0009-0007-7239-6760"
+abstract: >-
+  Alexei Abrikosov (1957) showed that in a Type II superconductor, magnetic flux enters the bulk as **quantized vortex filaments** arranged in a regular lattice — the **Abrikosov vortex lattice**. Each vortex carries exactly one flux quantum Φ₀ = h/2e. The Nobel Prize in Physics 2003 was awarded for this discovery.
